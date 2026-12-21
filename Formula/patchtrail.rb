@@ -1,24 +1,24 @@
 class Patchtrail < Formula
   desc "Automated security CLI for dependency scanning, SBOM/CBOM export, and CI evidence"
   homepage "https://patchtrail.io"
-  version "0.1.14"
+  version "0.1.16"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/patchtrail-io/patchtrail-cli/releases/download/v0.1.14/patchtrail-v0.1.14-darwin-arm64.tar.gz"
-      sha256 "3cd6bbd3a8f41b13abba74b914c45ef844b46d33b25d63457b710e705e25d3d7"
+      url "https://github.com/patchtrail-io/patchtrail-cli/releases/download/v0.1.16/patchtrail-v0.1.16-darwin-arm64.tar.gz"
+      sha256 "5d80bd137c5f9e2e63b94fcbf8fdb8195d82552d14c453feb10504e3e435c25f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/patchtrail-io/patchtrail-cli/releases/download/v0.1.14/patchtrail-v0.1.14-linux-arm64.tar.gz"
-      sha256 "a0416d2b738aa3f304c29fe25a2288681af162a6ea30fe87b48aebc4a23b0d85"
+      url "https://github.com/patchtrail-io/patchtrail-cli/releases/download/v0.1.16/patchtrail-v0.1.16-linux-arm64.tar.gz"
+      sha256 "3e2d7ae504e9c74e43ae6896c706664a5e2c7c5c8e8084357c931b8941a9d93c"
     end
     on_intel do
-      url "https://github.com/patchtrail-io/patchtrail-cli/releases/download/v0.1.14/patchtrail-v0.1.14-linux-amd64.tar.gz"
-      sha256 "4ecced427192957b87cd80f318dfefb4a9d010b083bfae00afcd14cbecb2e0c7"
+      url "https://github.com/patchtrail-io/patchtrail-cli/releases/download/v0.1.16/patchtrail-v0.1.16-linux-amd64.tar.gz"
+      sha256 "24cf2097b9da7cf8ceda004150863d8997ddd86554191fb6957c88d88e87dc47"
     end
   end
 
